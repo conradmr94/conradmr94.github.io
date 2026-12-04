@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.bd670310.css",
-    "main.js": "/static/js/main.d4fc684f.js",
+    "main.js": "/static/js/main.1f3e2c42.js",
     "static/js/453.f6c5a75e.chunk.js": "/static/js/453.f6c5a75e.chunk.js",
     "static/media/cormorant-garamond-latin-600-normal.woff": "/static/media/cormorant-garamond-latin-600-normal.5c7f15b437afde936555.woff",
     "static/media/cormorant-garamond-latin-400-normal.woff": "/static/media/cormorant-garamond-latin-400-normal.b0c90ad15c476e8f2136.woff",
@@ -63,11 +63,11 @@
     "static/media/lora-vietnamese-600-normal.woff2": "/static/media/lora-vietnamese-600-normal.33793d517059e265d952.woff2",
     "static/media/lora-vietnamese-400-normal.woff2": "/static/media/lora-vietnamese-400-normal.0fd42eba91a965fcc859.woff2",
     "main.bd670310.css.map": "/static/css/main.bd670310.css.map",
-    "main.d4fc684f.js.map": "/static/js/main.d4fc684f.js.map",
+    "main.1f3e2c42.js.map": "/static/js/main.1f3e2c42.js.map",
     "453.f6c5a75e.chunk.js.map": "/static/js/453.f6c5a75e.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.bd670310.css",
-    "static/js/main.d4fc684f.js"
+    "static/js/main.1f3e2c42.js"
   ]
 }
